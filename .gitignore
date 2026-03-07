@@ -1,3 +1,17 @@
+# ===== Node / TypeScript / CDK =====
+node_modules/
+dist/
+cdk.out/
+*.d.ts
+*.js.map
+*.js
+!jest.config.js
+
+# CDK context & staging bucket
+.cdk.staging/
+cdk.context.json
+
+# ===== Python / Lambda =====
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -14,7 +28,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
 lib64/
 parts/
 sdist/

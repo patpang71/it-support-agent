@@ -1,0 +1,26 @@
+{
+  "name": "it-support-agent",
+  "version": "0.1.0",
+  "description": "IT Support Agent – AWS Lambda + API Gateway deployed via CDK Pipeline",
+  "bin": {
+    "it-support-agent": "bin/my-service-app.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "aws-cdk": "^2.133.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.4.2"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.133.0",
+    "constructs": "^10.0.0",
+    "source-map-support": "^0.5.21"
+  }
+}
