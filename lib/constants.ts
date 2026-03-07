@@ -19,12 +19,13 @@ export const Constants = {
   PIPELINE_NAME: 'it-support-pipeline',
 
   // GitHub source (update these with your repository details)
-  GITHUB_OWNER: 'YOUR_GITHUB_OWNER',
+  GITHUB_OWNER: 'patpang71',
   GITHUB_REPO: 'it-support-agent',
   GITHUB_BRANCH: 'main',
 
   // GitHub CodeStar connection ARN (create via AWS Console > CodePipeline > Connections)
-  GITHUB_CONNECTION_ARN: 'arn:aws:codestar-connections:REGION:ACCOUNT_ID:connection/YOUR_CONNECTION_ID',
+  //GITHUB_CONNECTION_ARN: 'arn:aws:codestar-connections:us-west-2:698719916932:connection/20935eda-fbb8-4a57-b734-dd7461755619',
+  GITHUB_CONNECTION_ARN: 'arn:aws:codeconnections:us-west-2:698719916932:connection/20935eda-fbb8-4a57-b734-dd7461755619',
 
   // Bedrock
   BEDROCK_MODEL_ID: 'amazon.nova-lite-v1:0',
