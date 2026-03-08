@@ -28,5 +28,5 @@ export const Constants = {
   GITHUB_CONNECTION_ARN: 'arn:aws:codeconnections:us-west-2:698719916932:connection/20935eda-fbb8-4a57-b734-dd7461755619',
 
   // Bedrock
-  BEDROCK_MODEL_ID: 'amazon.nova-lite-v1:0',
+  BEDROCK_MODEL_ID: 'us.amazon.nova-lite-v1:0',
 };
