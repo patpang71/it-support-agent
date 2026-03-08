@@ -45,7 +45,8 @@ export class MyServiceStack extends cdk.Stack {
         effect: iam.Effect.ALLOW,
         actions: ['bedrock:InvokeModel'],
         resources: [
-          `arn:aws:bedrock:${this.region}::foundation-model/${Constants.BEDROCK_MODEL_ID}`,
+          `arn:aws:bedrock:${this.region}:${this.account}:inference-profile/${Constants.BEDROCK_MODEL_ID}`,
+          `arn:aws:bedrock:*::foundation-model/amazon.nova-lite-v1:0`,
         ],
       })
     );
